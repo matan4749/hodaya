@@ -53,9 +53,9 @@ header .btn{min-height:44px;font-size:1rem;padding:6px 20px}
 .sky{position:absolute;inset:0;background:linear-gradient(#efc3b5,#f8dccd 38%,#fdeedd 72%,#fff6e9)}
 .sun{position:absolute;left:50%;top:22%;width:min(58vh,92vw);aspect-ratio:1;margin-left:calc(min(58vh,92vw)/-2);border-radius:50%;background:radial-gradient(#fffaf0 0 48%,#fff0dcb3 50%,#ffecd45c 62%,#ffecd400 71%)}
 .hill{position:absolute;left:-6%;width:112%;height:46%;bottom:-6%}
-.fig{position:absolute;left:50%;bottom:0;height:66%;aspect-ratio:460/600;transform:translateX(-50%);transform-origin:50% 100%}
+.fig{position:absolute;left:50%;bottom:0;height:66%;aspect-ratio:960/1028;transform:translateX(-50%);transform-origin:50% 100%}
 .vase{position:absolute;bottom:-2%;left:calc(50% + min(30vh,34vw));height:52%;aspect-ratio:190/420}
-.fig svg,.vase svg,.hill svg{display:block;width:100%;height:100%;overflow:visible}
+.fig img{display:block;width:100%;height:100%;object-fit:contain;object-position:50% 100%}.vase svg,.hill svg{display:block;width:100%;height:100%;overflow:visible}
 .title{position:relative;z-index:2;display:grid;gap:1.15rem;justify-items:center;text-align:center;padding:104px 18px 28px}
 .title .lead{max-width:32ch}
 #hero .scene{position:relative;height:74vh;clip-path:inset(0 max(6vw,50% - 300px) 0 max(6vw,50% - 300px) round 999px 999px 0 0)}
@@ -68,8 +68,6 @@ header .btn{min-height:44px;font-size:1rem;padding:6px 20px}
 
 /* scene 2: words light up */
 #say{padding:clamp(120px,24vh,260px) max(6vw,22px)}#say p{max-width:17em;margin:auto;font-size:clamp(2.3rem,5.6vw,4.6rem);line-height:1.12;letter-spacing:-.03em;font-weight:700;color:var(--deep);text-wrap:balance}
-
-#art{padding:0 18px clamp(90px,14vh,170px)}#art img{display:block;width:min(100%,620px,62vh);height:auto;margin:auto;border-radius:44px;box-shadow:0 30px 70px #985e4e2e}
 
 /* scene 3: the phone tells the visit */
 #visit{position:relative;background:linear-gradient(var(--cream),#fbe9e0 30%,#f7ddd3)}
@@ -156,25 +154,6 @@ input,select,textarea{font:inherit;font-weight:400;color:var(--ink);background:#
 </style>
 </head>
 <body id="top">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="dress" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6bfb3"/><stop offset="1" stop-color="#cf9c8d"/></linearGradient><symbol id="mom" viewBox="110 20 460 600"><!-- mother -->
-<path d="M392 92c42 14 58 62 42 108 -10 34 8 62-10 92l-90 6-20-190z" fill="#8f7a6f"/>
-<path d="M292 228h72v70q-34 34-72 0z" fill="#e0baa4"/>
-<path d="M288 270q38 34 80 0c70 10 104 50 112 130l22 220H168l18-210c4-86 32-128 102-140z" fill="url(#dress)"/>
-<path d="M286 270q40 42 84 0l12 4q-50 62-108 0z" fill="#fcf2e9"/>
-<g transform="rotate(-13 320 170)"><ellipse cx="318" cy="172" rx="63" ry="78" fill="#efd0bb"/><path d="M345 101q36 24 36 72 0 60-52 77 34-60 16-149z" fill="#e4c0ab"/>
-<path d="M250 160c-4-62 34-92 78-90 50 2 78 40 72 104-2 20-8 34-14 42-2-52-24-84-58-98-20 22-46 36-78 42z" fill="#9a8376"/><circle cx="374" cy="70" r="37" fill="#9a8376"/><path d="M350 58q22-22 44-2" fill="none" stroke="#b3988b" stroke-width="5" stroke-linecap="round"/>
-<ellipse cx="373" cy="186" rx="11" ry="16" fill="#efd0bb"/><circle cx="374" cy="207" r="4" fill="#e4c794"/>
-<g fill="none" stroke="#9a8376" stroke-width="4" stroke-linecap="round"><path d="M268 178q11 9 23 1M313 180q12 9 25 0"/><path d="M266 158q12-7 24-2M313 157q14-6 26 3" stroke-width="3.500"/><path d="M296 182q-8 17 3 21" stroke="#d1ab96"/><path d="M286 220q14 11 30 0" stroke="#e6bfb3"/></g><circle cx="334" cy="203" r="10" fill="#e7b6a7" opacity=".6"/><circle cx="268" cy="201" r="8" fill="#e7b6a7" opacity=".6"/></g>
-<!-- baby -->
-<path d="M212 425c70-52 176-26 236 34 26 30 8 74-34 76-86 8-172 4-214-30z" fill="#fef8f2"/><path d="M222 500c70 26 150 24 236-10-4 28-22 44-44 45-86 8-160 4-200-22z" fill="#efe2d5"/>
-<path d="M330 418q-34 48-24 118M385 432q-26 44-14 103" fill="none" stroke="#e6d5c5" stroke-width="5"/>
-<circle cx="226" cy="432" r="55" fill="#f4d8c3"/><path d="M173 446c-8-46 22-74 58-70 30 2 52 24 51 54-20-30-62-34-109 16z" fill="#ad9282"/>
-<ellipse cx="228" cy="446" rx="9" ry="12" fill="#e9c4ae"/><g fill="none" stroke="#9a8376" stroke-width="3.500" stroke-linecap="round"><path d="M248 432q9 7 18 0"/><path d="M262 459q7 4 12-1" stroke="#c8988a"/></g><circle cx="251" cy="450" r="8" fill="#e7b6a7" opacity=".55"/>
-<!-- arms -->
-<path d="M196 372c-54 62-76 130-34 172 40 34 130 30 196 24" fill="none" stroke="#d9aa9c" stroke-width="66" stroke-linecap="round"/><path d="M180 366c-52 66-66 128-34 166" fill="none" stroke="#f3d8cf" stroke-width="8" stroke-linecap="round"/>
-<path d="M352 540c30-8 58-10 78-2 16 6 12 20 0 22 10 6 4 20-10 20-20 6-46 10-68 12z" fill="#efd0bb"/>
-<path d="M462 372c42 70 38 120-24 124" fill="none" stroke="#cf9c8d" stroke-width="58" stroke-linecap="round"/><path d="M440 468c-34-6-66-4-86 8-12 8-6 20 6 18-8 8 0 20 12 16 20 8 46 12 70 12z" fill="#efd0bb"/>
-</symbol></defs></svg>
 
 <header><div class="glass"><a class="logo" href="#top"><img src="logo-horizontal.svg" width="678" height="250" alt="הודיה, ייעוץ הנקה"></a>
 <nav aria-label="ניווט"><span id="ind" aria-hidden="true"></span><a href="#visit">הפגישה</a><a href="#help">במה אפשר לעזור</a><a href="#about">מי אני</a><a href="#services">שירותים</a><a href="#faq">שאלות</a></nav>
@@ -183,16 +162,14 @@ input,select,textarea{font:inherit;font-weight:400;color:var(--ink);background:#
 <main>
 <section id="hero"><div class="stage">
 <div class="title mv" id="title"><h1>עזרה בהנקה,<br>אצלך בבית.</h1><p class="lead">הודיה עמר, אחות ויועצת הנקה. מגיעה לאימהות באשקלון, בדרום ובשפלה.</p><a class="btn wa" href="#contact">כתבי לי בוואטסאפ</a><p class="small">כל הפרטים נמסרים בהודעה, בלי התחייבות.</p></div>
-<div class="scene" id="scene" role="img" aria-label="איור: אם מחזיקה תינוק עטוף, והשמש זורחת מאחוריהם"><div class="sky"></div><div class="sun mv" id="sun"></div>
+<div class="scene" id="scene" role="img" aria-label="איור: אם ותינוק אף אל אף, והשמש זורחת מאחוריהם"><div class="sky"></div><div class="sun mv" id="sun"></div>
 <div class="hill mv" id="h1"><svg viewBox="0 0 1200 400" preserveAspectRatio="none"><path d="M0 150C250 40 420 60 640 120S1020 150 1200 80V400H0z" fill="#f3cdbf"/></svg></div>
 <div class="hill mv" id="h2"><svg viewBox="0 0 1200 400" preserveAspectRatio="none"><path d="M0 240C220 130 400 140 640 210S1040 250 1200 170V400H0z" fill="#e8b8a8"/></svg></div>
-<div class="fig mv" id="fig"><svg><use href="#mom"/></svg></div><div class="vase mv" id="vase"><svg viewBox="485 190 190 430"><g transform="translate(545 470) rotate(16) scale(0.95)"><path d="M0 0Q8-120 0-250" fill="none" stroke="#d6baac" stroke-width="4"/><path d="M3 -50q18-34 54-40q-8 34 -54 40z" fill="#d6baac"/><path d="M3 -75q-18-34 -54-40q8 34 54 40z" fill="#d6baac"/><path d="M3 -105q18-34 54-40q-8 34 -54 40z" fill="#d6baac"/><path d="M3 -130q-18-34 -54-40q8 34 54 40z" fill="#d6baac"/><path d="M3 -160q18-34 54-40q-8 34 -54 40z" fill="#d6baac"/><path d="M3 -185q-18-34 -54-40q8 34 54 40z" fill="#d6baac"/><path d="M3 -215q18-34 54-40q-8 34 -54 40z" fill="#d6baac"/><path d="M0-235q-16-26 0-52 16 26 0 52z" fill="#d6baac"/></g><g transform="translate(535 470) rotate(-6) scale(0.95)"><path d="M0 0V-190" stroke="#ceb7a2" stroke-width="4"/><path d="M0-150c-34-30-34-120 4-190 34 66 34 160-4 190z" fill="#e6d3bc"/><path d="M0-160q-6-80 4-160M0-180q-16-40-14-80M2-180q14-40 14-80" fill="none" stroke="#f4e6d5" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(552 470) rotate(24) scale(0.8)"><path d="M0 0V-190" stroke="#ceb7a2" stroke-width="4"/><path d="M0-150c-34-30-34-120 4-190 34 66 34 160-4 190z" fill="#e6d3bc"/><path d="M0-160q-6-80 4-160M0-180q-16-40-14-80M2-180q14-40 14-80" fill="none" stroke="#f4e6d5" stroke-width="4" stroke-linecap="round"/></g><path d="M506 462h70q-4 14 2 30c16 44 14 90-10 120h-54c-24-30-26-76-10-120q6-16 2-30z" fill="#d9aa9c"/><path d="M548 462h28q-4 14 2 30c16 44 14 90-10 120h-26c26-50 24-100 6-150z" fill="#cf9c8d"/><path d="M500 535q41 14 82 0" fill="none" stroke="#f4e6d5" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/></svg></div></div>
+<div class="fig mv" id="fig"><img src="mom.webp" width="960" height="1028" alt=""></div><div class="vase mv" id="vase"><svg viewBox="485 190 190 430"><g transform="translate(545 470) rotate(16) scale(0.95)"><path d="M0 0Q8-120 0-250" fill="none" stroke="#d6baac" stroke-width="4"/><path d="M3 -50q18-34 54-40q-8 34 -54 40z" fill="#d6baac"/><path d="M3 -75q-18-34 -54-40q8 34 54 40z" fill="#d6baac"/><path d="M3 -105q18-34 54-40q-8 34 -54 40z" fill="#d6baac"/><path d="M3 -130q-18-34 -54-40q8 34 54 40z" fill="#d6baac"/><path d="M3 -160q18-34 54-40q-8 34 -54 40z" fill="#d6baac"/><path d="M3 -185q-18-34 -54-40q8 34 54 40z" fill="#d6baac"/><path d="M3 -215q18-34 54-40q-8 34 -54 40z" fill="#d6baac"/><path d="M0-235q-16-26 0-52 16 26 0 52z" fill="#d6baac"/></g><g transform="translate(535 470) rotate(-6) scale(0.95)"><path d="M0 0V-190" stroke="#ceb7a2" stroke-width="4"/><path d="M0-150c-34-30-34-120 4-190 34 66 34 160-4 190z" fill="#e6d3bc"/><path d="M0-160q-6-80 4-160M0-180q-16-40-14-80M2-180q14-40 14-80" fill="none" stroke="#f4e6d5" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(552 470) rotate(24) scale(0.8)"><path d="M0 0V-190" stroke="#ceb7a2" stroke-width="4"/><path d="M0-150c-34-30-34-120 4-190 34 66 34 160-4 190z" fill="#e6d3bc"/><path d="M0-160q-6-80 4-160M0-180q-16-40-14-80M2-180q14-40 14-80" fill="none" stroke="#f4e6d5" stroke-width="4" stroke-linecap="round"/></g><path d="M506 462h70q-4 14 2 30c16 44 14 90-10 120h-54c-24-30-26-76-10-120q6-16 2-30z" fill="#d9aa9c"/><path d="M548 462h28q-4 14 2 30c16 44 14 90-10 120h-26c26-50 24-100 6-150z" fill="#cf9c8d"/><path d="M500 535q41 14 82 0" fill="none" stroke="#f4e6d5" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/></svg></div></div>
 <div id="me" class="glass"><div class="hand">אני הודיה</div><p>אחות מוסמכת עם תואר שני במדעי האחיות, ויועצת הנקה. אגיע אלייך, נראה יחד הנקה אחת מקרוב, ונחליט על הצעדים הבאים.</p></div>
 </div></section>
 
 <section id="say"><p id="words">הנקה היא משהו שלומדים. לפעמים זה כואב, לפעמים מתסכל, ולפעמים צריך פשוט מישהי לידך שיודעת. בשביל זה אני מגיעה.</p></section>
-
-<section id="art"><img class="rv" src="together.webp" srcset="together-small.webp 720w,together.webp 1086w" sizes="(max-width:680px) 92vw,620px" width="1086" height="1448" loading="lazy" alt="איור: אם מחזיקה את התינוק שלה, אף אל אף, בפארק"></section>
 
 <section id="visit"><div class="stage"><div class="orb mv" id="o1" style="width:62vh;height:62vh;left:4%;top:16%"></div><div class="orb mv" id="o2" style="width:26vh;height:26vh;left:44%;top:8%;opacity:.55"></div>
 <ol class="caps"><li><b>לפני</b><h2>כותבת לי.</h2><p class="lead">בן או בת כמה הבייבי, מה קורה ואיפה את גרה. אשלח לך את כל הפרטים ונתאם מועד.</p></li>
@@ -200,7 +177,7 @@ input,select,textarea{font:inherit;font-weight:400;color:var(--ink);background:#
 <li><b>אחרי</b><h2>לא נעלמת.</h2><p class="lead">במשך כמה ימים אחרי הפגישה אפשר לשאול ולעדכן בוואטסאפ, ללא תשלום נוסף.</p></li></ol>
 <div class="dev" aria-hidden="true"><div class="phone mv" id="phone"><div class="scr">
 <div class="s1"><div class="who"><img src="favicon.svg" alt="">הודיה</div><div class="bub">היי הודיה, הבייבי בן שבוע וכואב לי להניק</div><div class="bub you">היי, טוב שכתבת. זה משהו שאפשר לבדוק יחד</div><div class="bub you">מתי בערך ההאכלה הבאה? אגיע לקראתה</div><div class="bub">איזה יופי, תודה!</div></div>
-<div class="s2"><div class="sky"></div><div class="sun"></div><div class="fig"><svg><use href="#mom"/></svg></div><div class="note glass"><b>הפגישה שלכן</b>בבית, בקצב שלך</div></div>
+<div class="s2"><div class="sky"></div><div class="sun"></div><div class="fig"><img src="mom.webp" width="960" height="1028" alt=""></div><div class="note glass"><b>הפגישה שלכן</b>בבית, בקצב שלך</div></div>
 <div class="s3"><div class="who"><img src="favicon.svg" alt="">הצעדים הבאים</div><div class="chk"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#985e4e"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/></svg>להתחיל בתנוחה שתרגלנו</div><div class="chk"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#985e4e"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/></svg>לשים לב לבליעות</div><div class="chk"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#985e4e"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#fff" stroke-width="2.200" stroke-linecap="round"/></svg>לשקול בטיפת חלב</div><div class="bub you">בוקר טוב! איך היה הלילה?</div><div class="bub">הרבה יותר נעים</div></div>
 </div></div><div class="cap">הדמיה</div></div></div></section>
 
@@ -348,7 +325,7 @@ const frame=()=>{
     $('scene').style.clipPath=`inset(${arch*(1-e)}px ${side}px 0 ${side}px round ${r}px ${r}px 0 0)`;
     const o=1-P(p,.06,.26);$('title').style.opacity=o;$('title').style.visibility=o?'visible':'hidden';T('title',`translateY(${-90*P(p,0,.3)}px) scale(${mix(1,.9,P(p,0,.3))})`);
     const c=ease(P(p,.56,.82));
-    T('fig',`translate(-50%,${phone?-c*17*H/100:0}px) translateX(${phone?0:-c*W*.13}px) scale(${mix(Math.min(.74,(H-arch)*.93/(H*.66)),phone?.98:1.12,e)})`);
+    T('fig',`translate(-50%,${phone?-c*17*H/100:0}px) translateX(${phone?0:-c*W*.13}px) scale(${mix(Math.min(.74,(H-arch)*.93/(H*.66)),phone?.88:1.12,e)})`);
     T('sun',`translateY(${mix(.42,phone?-.09:-.06,ease(P(p,0,.8)))*H}px) translateX(${phone?0:-c*W*.13}px) scale(${mix(.7,1.06,e)})`);
     T('h1',`translateY(${mix(12,-3,e)}%)`);T('h2',`translateY(${mix(24,0,e)}%)`);T('vase',`translate(${mix(-10,phone?0:4,e)}%,${mix(40,0,e)}%) scale(${mix(.7,1.1,e)})`);
     $('me').style.opacity=c;$('me').style.visibility=c?'visible':'hidden';$('me').style.transform=`translateY(${(1-c)*90}px) scale(${mix(.9,1,c)})`
